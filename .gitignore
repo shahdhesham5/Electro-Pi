@@ -1,0 +1,9 @@
+# Environment and secrets – do not commit
+.env
+
+# Python
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+*.egg-info
